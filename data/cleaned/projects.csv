@@ -1,0 +1,6 @@
+project_id,project_name,location,project_type,contract_value_inr,estimated_budget_inr,start_date,planned_end_date,status
+P001,SVL Shamshabad Logistics Park,Shamshabad,Warehouse & Logistics,118000000,100000000,2025-01-15,2026-04-30,In Progress
+P002,SVL Khammam Residential Towers,Khammam,Residential Apartments,885000000,750000000,2025-03-10,2026-12-20,In Progress
+P003,SVL Jammalamadugu Industrial Shed,Jammalamadugu,Industrial Facility,708000000,600000000,2025-02-01,2025-11-30,Completed
+P004,SVL Shamshabad Commercial Complex,Shamshabad,Commercial Building,590000000,500000000,2025-06-01,2026-09-30,Delayed
+P005,SVL Khammam Community Hospital,Khammam,Healthcare Facility,472000000,400000000,2025-08-15,2026-11-15,In Progress
